@@ -43,7 +43,7 @@ dependencies {
     implementation("io.springfox:springfox-boot-starter:3.0.0")
 
     // to use newArrayList()
-    implementation('com.google.guava:guava:31.1-jre')
+    implementation('com.google.guava:guava:33.6.0-jre')
 
     // to use AOP
     implementation 'org.springframework.boot:spring-boot-starter-aop'
